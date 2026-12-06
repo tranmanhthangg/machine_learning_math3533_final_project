@@ -40,9 +40,9 @@ Nhóm khảo sát dữ liệu, làm sạch và chuẩn hóa, trực quan hóa b�
 
 1. `tranmanhthang_27_data_processing.ipynb` — khảo sát dữ liệu, kiểm tra chất lượng và tạo tập đã làm sạch.
 2. `tranmanhthang_27_dimensionality_reduction.ipynb` — phân tích, trực quan hóa và xuất dữ liệu PCA/LDA.
-3. `tranmanhthang_27_knn.ipynb` — thí nghiệm phân loại K-NN.
-4. `tranmanhthang_27_gaussian_naive_bayes.ipynb` — cài đặt Gaussian Naive Bayes bằng NumPy và đánh giá mô hình.
-5. `tranmanhthang_27_softmax_classification.ipynb` — phân loại Softmax và thí nghiệm hồi quy tuyến tính phụ trợ trên xác suất Softmax.
+3. `tranmanhthang_27_knn.ipynb` — phân loại K-NN và đánh giá.
+4. `tranmanhthang_27_gaussian_naive_bayes.ipynb` — phân loại Gaussian Naive Bayes và đánh giá.
+5. `tranmanhthang_27_softmax_classification.ipynb` — phân loại Softmax, đánh giá và thí nghiệm hồi quy tuyến tính phụ trợ trên xác suất Softmax.
 
 ## Thực nghiệm
 
