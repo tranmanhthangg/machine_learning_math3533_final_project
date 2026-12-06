@@ -20,7 +20,6 @@ Nhóm khảo sát dữ liệu, làm sạch và chuẩn hóa, trực quan hóa b�
 
 ```text
 .
-├── .gitignore
 ├── data/
 │   ├── Dry_Bean_Dataset.csv
 │   ├── Dry_Bean_Dataset_cleaned.csv
