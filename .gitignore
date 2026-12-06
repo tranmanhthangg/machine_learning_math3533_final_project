@@ -1,0 +1,14 @@
+# Keep the published repository limited to the requested structure.
+/*
+!/.gitignore
+!/data/
+!/notebooks/
+!/tranmanhthang_27_readme.md
+!/tranmanhthang_27_presentation.pdf
+!/tranmanhthang_27_report.pdf
+
+# Keep only source data and notebooks inside the published folders.
+/data/*
+!/data/*.csv
+/notebooks/*
+!/notebooks/*.ipynb
