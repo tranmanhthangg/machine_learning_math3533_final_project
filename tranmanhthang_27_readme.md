@@ -31,7 +31,7 @@ Nhóm khảo sát dữ liệu, làm sạch và chuẩn hóa, trực quan hóa b�
 │   ├── tranmanhthang_27_gaussian_naive_bayes.ipynb
 │   ├── tranmanhthang_27_knn.ipynb
 │   └── tranmanhthang_27_softmax_classification.ipynb
-├── README.md
+├── tranmanhthang_27_readme.md
 ├── tranmanhthang_27_presentation.pdf
 └── tranmanhthang_27_report.pdf
 ```
